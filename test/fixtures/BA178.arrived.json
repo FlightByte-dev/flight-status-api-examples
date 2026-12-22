@@ -1,0 +1,157 @@
+{
+  "flightKey": "BA178:2026-12-21@JFK-LHR",
+  "carrierCode": "BA",
+  "flightNumber": "178",
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-22T14:13:24.214Z",
+  "carrier": {
+    "iata": "BA",
+    "icao": "BAW",
+    "name": "British Airways"
+  },
+  "operatedBy": null,
+  "codeshares": [
+    {
+      "carrier": "AA",
+      "name": "American Airlines",
+      "flightNumber": "6939"
+    },
+    {
+      "carrier": "AS",
+      "name": "Alaska Airlines",
+      "flightNumber": "5262"
+    },
+    {
+      "carrier": "AY",
+      "name": "Finnair",
+      "flightNumber": "5478"
+    },
+    {
+      "carrier": "EI",
+      "name": "Aer Lingus",
+      "flightNumber": "8878"
+    },
+    {
+      "carrier": "IB",
+      "name": "Iberia",
+      "flightNumber": "3564"
+    }
+  ],
+  "departure": {
+    "airport": {
+      "iata": "JFK",
+      "icao": "KJFK",
+      "code": "JFK",
+      "name": "New York John F. Kennedy International Airport",
+      "city": "New York",
+      "state": "NY",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "emoji": "🇺🇸",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/us.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/us.svg?shape=1x1"
+      },
+      "timezone": "America/New_York"
+    },
+    "terminal": "8",
+    "gate": null,
+    "baggage": null,
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-21T13:05:00.000Z",
+        "local": "2026-12-21T08:05:00.000",
+        "timezone": "EST"
+      },
+      "estimatedGate": null,
+      "actualGate": {
+        "utc": "2026-12-21T12:58:00.000Z",
+        "local": "2026-12-21T07:58:00.000",
+        "timezone": "EST"
+      },
+      "scheduledRunway": {
+        "utc": "2026-12-21T13:28:00.000Z",
+        "local": "2026-12-21T08:28:00.000",
+        "timezone": "EST"
+      },
+      "estimatedRunway": null,
+      "actualRunway": {
+        "utc": "2026-12-21T13:36:00.000Z",
+        "local": "2026-12-21T08:36:00.000",
+        "timezone": "EST"
+      }
+    },
+    "bestTimeUtc": "2026-12-21T12:58:00.000Z",
+    "delayMinutes": -7
+  },
+  "arrival": {
+    "airport": {
+      "iata": "LHR",
+      "icao": "EGLL",
+      "code": "LHR",
+      "name": "London Heathrow Airport",
+      "city": "London",
+      "state": "EN",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "emoji": "🇬🇧",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/gb.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/gb.svg?shape=1x1"
+      },
+      "timezone": "Europe/London"
+    },
+    "terminal": "5",
+    "gate": null,
+    "baggage": "10",
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-21T20:00:00.000Z",
+        "local": "2026-12-21T20:00:00.000",
+        "timezone": "GMT"
+      },
+      "estimatedGate": null,
+      "actualGate": {
+        "utc": "2026-12-21T20:02:00.000Z",
+        "local": "2026-12-21T20:02:00.000",
+        "timezone": "GMT"
+      },
+      "scheduledRunway": {
+        "utc": "2026-12-21T19:06:00.000Z",
+        "local": "2026-12-21T19:06:00.000",
+        "timezone": "GMT"
+      },
+      "estimatedRunway": null,
+      "actualRunway": {
+        "utc": "2026-12-21T19:54:00.000Z",
+        "local": "2026-12-21T19:54:00.000",
+        "timezone": "GMT"
+      }
+    },
+    "bestTimeUtc": "2026-12-21T20:02:00.000Z",
+    "delayMinutes": 2
+  },
+  "diverted": null,
+  "status": {
+    "code": "L",
+    "label": "Arrived",
+    "phase": "arrived",
+    "delayed": false,
+    "cancelled": false,
+    "diverted": false,
+    "departureGateDelayMinutes": 0,
+    "arrivalGateDelayMinutes": 2
+  },
+  "equipment": {
+    "tailNumber": "G-VIIH",
+    "iata": "772",
+    "name": "Boeing 777-200 / 200ER"
+  },
+  "duration": {
+    "scheduledMinutes": 415,
+    "estimatedMinutes": null,
+    "actualMinutes": 424
+  },
+  "alternates": [],
+  "cached": false
+}
